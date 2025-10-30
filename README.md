@@ -1,4 +1,4 @@
-<h2 align="center">React > Angular</h2>
+<h2 align="center">+2 años exp en desarrollo web</h2>
 
 
 ###
