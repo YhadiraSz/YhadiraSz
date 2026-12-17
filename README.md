@@ -1,12 +1,7 @@
 <h1 align="center">Hola, soy Yhadira 👋</h1>
 <h3 align="center">Desarrolladora Full Stack | Integraciones y automatización</h3>
 
-Más de 3 años creando sistemas empresariales. Me especializo en automatizar procesos financieros, contables y de recursos humanos:
-
-- **Finanzas y planillas:** conciliación bancaria, cobranzas y cálculo de remuneraciones.
-- **SUNAT:** facturación electrónica y SIRE.
-- **Comunicación e IA:** llamadas y WhatsApp con Twilio, lectura de comprobantes con OCR y asistencia con IA en tiempo real.
-- **Automatización web:** bots con Python y Playwright.
+Más de 3 años creando sistemas empresariales de principio a fin: **web, móvil, APIs y bases de datos**. Integro plataformas, automatizo procesos y aplico **inteligencia artificial** para que cada negocio trabaje más rápido y de forma segura.
 
 ## Tecnologías
 
